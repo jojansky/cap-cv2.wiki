@@ -24,14 +24,14 @@ Following is the approach to the Visualization:
 
 
 ## Deciding Models and Model Building 
-_Based on the nature of the problem, decide what algorithms will be suitable and why ? Experiment with different algorithms and get the performance of each algorithm._]
+_Based on the nature of the problem, decide what algorithms will be suitable and why ? Experiment with different algorithms and get the performance of each algorithm._
 
 Based on the problem statement following approaches / algorithms can be used: 
 1. ResNet-50 or Resnet-150
 1. YOLO - Based Architecture.
 
 ## How to improve your model performance
-_What are the approaches you can take to improve your model? Can you do some feature selection, data manipulation and model improvements. _
+_What are the approaches you can take to improve your model? Can you do some feature selection, data manipulation and model improvements._
 
 The model performance could be improved with the following: 
 1. Data Augmentation - different techniques like cropping, padding, and horizontal flipping, which are commonly used to train large neural networks
