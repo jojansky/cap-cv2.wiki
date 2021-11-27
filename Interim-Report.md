@@ -6,12 +6,14 @@ The objective is to build a car classification model with GUI. When an image is 
 This application be used to identify cars from images that has application across different fields like - crime investigation, used car portals, journalism, etc.
 
 ## Summary of the Approach to EDA and Pre-processing
-_Include any insightful visualization you have teased out of the data. If you have identified particularly meaningful features, interactions or summary data, share them and explain what you noticed. _
+_Include any insightful visualization you have teased out of the data. If you have identified particularly meaningful features, interactions or summary data, share them and explain what you noticed._
 
 _Visual displays are powerful when used well, so think carefully about what information the display conveys._
+
+
 Following is the approach to the Visualization: 
 1. Exploring the data set / folder structure to understand how to parse the information.
-1. 
+1. Parsing the boudingbox information provided.
 1. Balance of the dataset (split between test and train)
 1. Different labels available 
 1. Resolution / metadata of the images
