@@ -1,6 +1,6 @@
 ## Summary of the problem statement
 _every good abstract describes briefly what as intended at the outset, and summarizes findings and implications_
-The objective is build a car classification model with GUI. When an image is input through the GUI, the model would draw a bounding box and provide information about the make and the model of the car. The dataset used to train the model is Stanford Car Dataset. It contains multiple attributes about the car that can be used to classify it.
+The objective is to build a car classification model with GUI. When an image is input through the GUI, the model would draw a bounding box and provide information about the make and the model of the car. The dataset used to train the model is Stanford Car Dataset. It contains multiple attributes about the car that can be used to classify it.
 
 ## Summary of the Approach to EDA and Pre-processing
 _Include any insightful visualization you have teased out of the data. If you have identified particularly meaningful features, interactions or summary data, share them and explain what you noticed. _
