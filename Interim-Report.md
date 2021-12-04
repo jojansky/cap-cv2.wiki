@@ -33,7 +33,12 @@ Based on the problem statement and above factors, the following algorithms can b
 1. Fast - RCNN Based Model
 1. YOLO Based Model
 
-### Reasons for Choosing YOLO
+### YOLO
+
+YOLO is a state of art algorithm for object detection. This is the fastest and accurate object detection algorithm. This is because it is oneshot learning algorithm. It skips the region proposals layer. 
+
+#### Reasons for Choosing YOLO V5
+
 YOLO is a state of art algorithm for object detection. This is the fastest and accurate object detection algorithm. This is because it is oneshot learning algorithm. It skips the region proposals layer. 
 
 For this project we need an algorithm to work in real time, rather than batch processing, hence speed is significant. 
@@ -41,6 +46,9 @@ For this project we need an algorithm to work in real time, rather than batch pr
 The biggest draw back of YOLO is that it cannot detect small and very small images. However, in the dataset we have cars which occupy more than one grid of YOLO. Hence, this drawback is not significant with YOLO.
 
 We are using a transfer learning based approach for YOLO. We use the pretrained model 
+
+#### The Method
+
 
 ### Reasons for choosing Fast R-CNN
 Following are the major reasons for choosing Fast R-CNN over RCNN:
