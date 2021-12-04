@@ -55,4 +55,4 @@ The model performance could be improved with the following:
 1. Data Augmentation - different techniques like cropping, padding, and horizontal flipping, which are commonly used to train large neural networks
 1. Moving it to cloud - By moving the CNN to cloud using something like databricks architecture, we could do wonders. 
 1. Deploying an cloud based piplelines that allow us to quickly experiment with different CNNs. 
-
+1. For YOLO, we could use different models like V5n, V5s, V5m, V5l, V5x. We have to find the sweet spot between accuracy and inference speed between these models.
