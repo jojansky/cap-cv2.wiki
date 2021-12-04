@@ -23,7 +23,6 @@ Following is the approach to the Visualization:
     1. Check if all angles are covered - from top / bottom, etc.
 
 
-
 ## Deciding Models and Model Building 
 _Based on the nature of the problem, decide what algorithms will be suitable and why ? Experiment with different algorithms and get the performance of each algorithm._
 
@@ -33,13 +32,16 @@ Based on the problem statement following approaches / algorithms can be used:
 1. YOLO Based Model
 
 ### Reasons for Choosing YOLO
-Following are the major reasons for choosing YOLO: 
-1. Since it is real time, we need the algorithm to be fast. 
-1. It is faster, since it is oneshot alogrithm - the region proposals are removed.
-1. Since we do not have images in which the object is very small, the biggest issue of YOLO would not be a problem for this dataset. 
+YOLO is a state of art algorithm for object detection. This is the fastest and accurate object detection algorithm. This is because it is oneshot learning algorithm. It skips the region proposals layer. 
 
+For this project we need an algorithm to work in real time, rather than batch processing, hence speed is significant. 
+
+The biggest draw back of YOLO is that it cannot detect small and very small images. However, in the dataset we have cars which occupy more than one grid of YOLO. Hence, this drawback is not significant with YOLO.
+
+We are using a transfer learning based approach for YOLO. We use the pretrained model 
 
 ### Reasons for choosing RCNN
+Following are the major reasons for choosing YOLO: 
 
 ## How to improve your model performance
 _What are the approaches you can take to improve your model? Can you do some feature selection, data manipulation and model improvements._
