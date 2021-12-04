@@ -48,7 +48,17 @@ The biggest draw back of YOLO is that it cannot detect small and very small imag
 We are using a transfer learning based approach for YOLO. We use the pretrained model 
 
 #### The Method
-
+1. Prepare the dataset to be used for YOLO V5.
+    1. Creating the dataset.yaml 
+    1. Creating the Annotations - the bounding box and the labels
+1. Organize Directories 
+    1. Create a the /coco128 in the /datasets directory.
+    1. Place the labels and images. 
+1. Choosing the Model
+    1. YOLOv5s - the smallest to provide the quick inference times, but the accuracy is smaller
+    1. YOLOv5x is the biggest with highest accuracy, but slower inference time. 
+    1. YOLOv5m YOLOv5l in-between. 
+1. Training and Logging the different tests. 
 
 ### Reasons for choosing Fast R-CNN
 Following are the major reasons for choosing Fast R-CNN over RCNN:
