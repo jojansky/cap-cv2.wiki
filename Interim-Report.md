@@ -26,7 +26,9 @@ Following is the approach to the Visualization:
 ## Deciding Models and Model Building 
 _Based on the nature of the problem, decide what algorithms will be suitable and why ? Experiment with different algorithms and get the performance of each algorithm._
 
-Based on the problem statement following approaches / algorithms can be used: 
+Two major factors to evaluate an object detection algorithm are inference speed and accuracy. 
+
+Based on the problem statement and above factors, the following algorithms can be used: 
 1. CNN Based Model
 1. Fast - RCNN Based Model
 1. YOLO Based Model
@@ -40,8 +42,11 @@ The biggest draw back of YOLO is that it cannot detect small and very small imag
 
 We are using a transfer learning based approach for YOLO. We use the pretrained model 
 
-### Reasons for choosing RCNN
-Following are the major reasons for choosing YOLO: 
+### Reasons for choosing Fast R-CNN
+Following are the major reasons for choosing Fast R-CNN over RCNN:
+1. R-CNN would need to classify 2000 region proposals.
+1. R-CNN takes around a minute for each test image, hence cannot be used for real time.
+1. Learning even at the RoI pooling layer. 
 
 ## How to improve your model performance
 _What are the approaches you can take to improve your model? Can you do some feature selection, data manipulation and model improvements._
