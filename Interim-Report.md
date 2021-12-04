@@ -28,8 +28,18 @@ Following is the approach to the Visualization:
 _Based on the nature of the problem, decide what algorithms will be suitable and why ? Experiment with different algorithms and get the performance of each algorithm._
 
 Based on the problem statement following approaches / algorithms can be used: 
-1. ResNet-50 or Resnet-150
-1. YOLO - Based Architecture.
+1. CNN Based Model
+1. Fast - RCNN Based Model
+1. YOLO Based Model
+
+### Reasons for Choosing YOLO
+Following are the major reasons for choosing YOLO: 
+1. Since it is real time, we need the algorithm to be fast. 
+1. It is faster, since it is oneshot alogrithm - the region proposals are removed.
+1. Since we do not have images in which the object is very small, the biggest issue of YOLO would not be a problem for this dataset. 
+
+
+### Reasons for choosing RCNN
 
 ## How to improve your model performance
 _What are the approaches you can take to improve your model? Can you do some feature selection, data manipulation and model improvements._
