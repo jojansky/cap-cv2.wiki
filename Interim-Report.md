@@ -3,7 +3,13 @@ _every good abstract describes briefly what as intended at the outset, and summa
 
 The objective is to build a car classification model with GUI. When an image is input through the GUI, the model would draw a bounding box and provide information about the make and the model of the car. The dataset used to train the model is Stanford Car Dataset. It contains multiple attributes about the car that can be used to classify it.
 
-This application be used to identify cars from images that has application across different fields like - crime investigation, used car portals, journalism, etc.
+This application be used to identify cars from images that has application across different fields like - 
+1. Crime investigation - 
+1. Used car portals - 
+1. Journalism - 
+1. Car Counting -
+1. Car 
+1. Car Garage - 
 
 ## Summary of the Approach to EDA and Pre-processing
 _Include any insightful visualization you have teased out of the data. If you have identified particularly meaningful features, interactions or summary data, share them and explain what you noticed._
@@ -13,7 +19,7 @@ _Visual displays are powerful when used well, so think carefully about what info
 
 Following is the approach to the Visualization: 
 1. Exploring the data set / folder structure to understand how to parse the information.
-1. Parsing the boudingbox information provided.
+1. Parsing the bouding box information provided.
 1. Balance of the dataset (split between test and train)
 1. Different labels available 
 1. Resolution / metadata of the images
@@ -30,7 +36,7 @@ Two major factors to evaluate an object detection algorithm are inference speed 
 
 Based on the problem statement and above factors, the following algorithms can be used: 
 1. CNN Based Model
-1. Fast - RCNN Based Model
+1. Faster - RCNN Based Model
 1. YOLO Based Model
 
 ### YOLO
@@ -60,8 +66,8 @@ We are using a transfer learning based approach for YOLO. We use the pretrained 
     1. YOLOv5m YOLOv5l in-between. 
 1. Training and Logging the different tests. 
 
-### Reasons for choosing Fast R-CNN
-Following are the major reasons for choosing Fast R-CNN over RCNN:
+### Reasons for choosing Faster R-CNN
+Following are the major reasons for choosing Faster R-CNN over RCNN:
 1. R-CNN would need to classify 2000 region proposals.
 1. R-CNN takes around a minute for each test image, hence cannot be used for real time.
 1. Learning even at the RoI pooling layer. 
