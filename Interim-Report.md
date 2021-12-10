@@ -4,8 +4,8 @@ _every good abstract describes briefly what as intended at the outset, and summa
 The objective is to build a car classification model with GUI. When an image is input through the GUI, the model would draw a bounding box and provide information about the make and the model of the car. The dataset used to train the model is Stanford Car Dataset. It contains multiple attributes about the car that can be used to classify it.
 
 This application be used to identify cars from images that has application across different fields like - 
-1. Crime investigation - 
-1. Used car portals - 
+1. Crime investigation - When they have to identify a car from a video feed, they could use this model. That way they can get the make and model of the car quickly.
+1. Used car portals - Use case - When users upload the picture of their car to sell, the UI Model could complete the other fields automatically for them. Also, this can be used to provide recommendations for similar cars for the users. 
 1. Journalism - 
 1. Car Counting -
 1. Car 
