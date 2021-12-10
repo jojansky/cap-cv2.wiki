@@ -6,10 +6,10 @@ The objective is to build a car classification model with GUI. When an image is 
 This application be used to identify cars from images that has application across different fields like - 
 1. Crime investigation - When they have to identify a car from a video feed, they could use this model. That way they can get the make and model of the car quickly.
 1. Used car portals - Use case - When users upload the picture of their car to sell, the UI Model could complete the other fields automatically for them. Also, this can be used to provide recommendations for similar cars for the users. 
-1. Journalism - 
-1. Car Counting -
-1. Car 
-1. Car Garage - 
+1. Journalism - Can be used to identify and describe a photo. Like in the caption, it could be detailed, user passing before a car. 
+1. Car Counting - Could be used by the manufacturers for market study, counting cars of a particular type that are running in an area. This could be used by the authorities as well. Since they might be interested in understanding the age of the cars that is currently plying the road. 
+1. Car Services - Could be used to provide after sales service. 
+1. Car Garage - Car Garage door manuactuers could implement this model, to understand the type of the cars and track it centrally.
 
 ## Summary of the Approach to EDA and Pre-processing
 _Include any insightful visualization you have teased out of the data. If you have identified particularly meaningful features, interactions or summary data, share them and explain what you noticed._
