@@ -54,6 +54,8 @@ The biggest draw back of YOLO is that it cannot detect small and very small imag
 
 We are using a transfer learning based approach for YOLO. We use the pretrained model 
 
+![Comparison of different YOLO models ](https://cdn-images-1.medium.com/max/1024/1*MS_sC3rpdyOGSJF8rwoJxA.png)
+
 #### The Method
 1. Prepare the dataset to be used for YOLO V5.
     1. Creating the dataset.yaml 
