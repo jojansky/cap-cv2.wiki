@@ -33,3 +33,7 @@ Other files:
 1. https://arxiv.org/pdf/1504.08083.pdf
 1. https://arxiv.org/pdf/1506.01497.pdf
 1. https://arxiv.org/pdf/1506.02640v5.pdf
+
+
+### Random ones
+1. https://www.pyimagesearch.com/2020/01/20/intro-to-anomaly-detection-with-opencv-computer-vision-and-scikit-learn/
