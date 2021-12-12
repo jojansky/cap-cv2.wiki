@@ -9,7 +9,7 @@ This application be used to identify cars from images that has application acros
 1. Journalism - Can be used to identify and describe a photo. Like in the caption, it could be detailed, user passing before a car. 
 1. Car Counting - Could be used by the manufacturers for market study, counting cars of a particular type that are running in an area. This could be used by the authorities as well. Since they might be interested in understanding the age of the cars that is currently plying the road. 
 1. Car Services - Could be used to provide after sales service. 
-1. Car Garage - Car Garage door manuactuers could implement this model, to understand the type of the cars and track it centrally.
+1. Car Garage - Car Garage door manufactures could implement this model, to understand the type of the cars and track it centrally.
 
 ## Summary of the Approach to EDA and Pre-processing
 _Include any insightful visualization you have teased out of the data. If you have identified particularly meaningful features, interactions or summary data, share them and explain what you noticed._
@@ -24,8 +24,8 @@ Following is the approach to the Visualization:
 1. Different labels available 
 1. Resolution / metadata of the images
 1. Detecting multiple cars.
-1. Detecting anomaly and outliers in the dataset - Using Isolation Forests
-1. Detecting black and white images. If they are small, they can be ignored.
+1. Detecting anomaly and outliers in the dataset.
+1. Detecting black and white images. If the no. of images are small they can be ignored.
 1. Display multiple photos to help in eyeballing. 
     1. Eyeballing to see if photos of the cars cover all the sides. 
     1. Check if all angles are covered - from top / bottom, etc.
@@ -40,6 +40,12 @@ Based on the problem statement and above factors, the following algorithms can b
 1. CNN Based Model
 1. Faster - RCNN Based Model
 1. YOLO Based Model
+
+### Design of Experiments
+1. Convert every image into black and white images. 
+1. Ignore all the black and white image.
+1. Data Augumentation. 
+1. Multiple Models - CNN, RCNN, YOLO V5
 
 ### YOLO
 
@@ -76,11 +82,6 @@ Following are the major reasons for choosing Faster R-CNN over RCNN:
 1. R-CNN takes around a minute for each test image, hence cannot be used for real time.
 1. Learning even at the RoI pooling layer.
 
-### Design of Experiments
-1. Convert every image into black and white images. 
-1. Ignore all the black and white image.
-1. Data Augumentation. 
-1. Multiple Models - CNN, RCNN, YOLO V5
 
 ## How to improve your model performance
 _What are the approaches you can take to improve your model? Can you do some feature selection, data manipulation and model improvements._
