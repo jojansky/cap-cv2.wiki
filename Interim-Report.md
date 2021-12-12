@@ -52,8 +52,15 @@ We looked into the aspect ratio of the images and their bounding boxes. The imag
 #### Aspect ratio of Images
 ![](https://github.com/jojansky/cap-cv2/blob/558cd68d45cbf512abfd1e366fb13c09a9338e0a/images/aspect-ratio-images.png)
 
-### Aspect ratio of bounding boxes
+#### Aspect ratio of bounding boxes
 ![](https://github.com/jojansky/cap-cv2/blob/558cd68d45cbf512abfd1e366fb13c09a9338e0a/images/aspect-ratio-boundingbox.png)
+
+### Inference from EDA
+Following are the inference from EDA:
+1. We have class imbalance, need to do data augmentation of minority classes. 
+2. We have both black and white and colored images.
+3. We have images with different aspect ratios. Most of the images lie 1.3 and 2.0. when we resize the image for model training, we need to take care of maintaining the high aspect ratio. 
+4. The aspect ratios of the bounding boxes fall in the range of 1.0 to 3.5. The reason for the variance of this bounding box could be because of the nature of the cars. For ex. Sedans and sports cars would have a higher width to height ratio compared to hatchbacks. 
 
 ## Deciding Models and Model Building 
 _Based on the nature of the problem, decide what algorithms will be suitable and why ? Experiment with different algorithms and get the performance of each algorithm._
