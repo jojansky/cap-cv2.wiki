@@ -24,7 +24,7 @@ Following is the approach to the Visualization:
 1. Different labels available 
 1. Resolution / metadata of the images
 1. Detecting multiple cars.
-1. Detecting anomaly in the dataset.
+1. Detecting anomaly and outliers in the dataset - Using Isolation Forests
 1. Display multiple photos to help in eyeballing. 
     1. Eyeballing to see if photos of the cars cover all the sides. 
     1. Check if all angles are covered - from top / bottom, etc.
