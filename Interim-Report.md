@@ -86,6 +86,11 @@ Data Augmentation - using CV2. Horizontal Flip. Shifting position of image, left
 <include the diagram here. 
 1. Experiment 5 - Multiple Models - CNN, RCNN, YOLO V5.
 
+### Custom CNN
+We have used a custom CNN object detection model. This is a vanilla model. We will use this as a baseline model for further experiments with the state of the art models like YOLO and Faster RCNN.
+
+VGG-16 is used for this. <to include the diagram>
+
 ### YOLO
 
 YOLO is a state of art algorithm for object detection. This is the fastest and accurate object detection algorithm. This is because it is oneshot learning algorithm. It skips the region proposals layer. 
