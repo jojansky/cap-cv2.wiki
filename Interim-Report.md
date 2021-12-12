@@ -61,8 +61,8 @@ We are using a transfer learning based approach for YOLO. We use the pretrained 
     1. Creating the dataset.yaml 
     1. Creating the Annotations - the bounding box and the labels
 1. Organize Directories 
-    1. Create a the /coco128 in the /datasets directory.
-    1. Place the labels and images. 
+    1. Create /coco128 in the /datasets directory.
+    1. Place the labels and images as prescribed by yolov5.
 1. Choosing the Model
     1. YOLOv5s - the smallest to provide the quick inference times, but the accuracy is smaller
     1. YOLOv5x is the biggest with highest accuracy, but slower inference time. 
@@ -73,7 +73,7 @@ We are using a transfer learning based approach for YOLO. We use the pretrained 
 Following are the major reasons for choosing Faster R-CNN over RCNN:
 1. R-CNN would need to classify 2000 region proposals.
 1. R-CNN takes around a minute for each test image, hence cannot be used for real time.
-1. Learning even at the RoI pooling layer. 
+1. Learning even at the RoI pooling layer.
 
 ## How to improve your model performance
 _What are the approaches you can take to improve your model? Can you do some feature selection, data manipulation and model improvements._
