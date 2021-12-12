@@ -16,7 +16,6 @@ _Include any insightful visualization you have teased out of the data. If you ha
 
 _Visual displays are powerful when used well, so think carefully about what information the display conveys._
 
-
 Following is the approach to the Visualization: 
 1. Exploring the data set / folder structure to understand how to parse the information.
 1. Parsing the bounding box information provided.
@@ -30,6 +29,15 @@ Following is the approach to the Visualization:
     1. Eyeballing to see if photos of the cars cover all the sides. 
     1. Check if all angles are covered - from top / bottom, etc.
 
+### No. of classes
+The dataset has 196 classes.
+
+#### Number of classes in Train Dataset
+![Number of classes in Train Dataset](https://github.com/jojansky/cap-cv2/blob/07b4b551d2084c406376052df117b78089b7fba1/images/train-classes.png)
+
+#### Number of classes in Test Dataset
+![Number of classes in Test Dataset](https://github.com/jojansky/cap-cv2/blob/8163066ae3ed1103482a2dda68b956fdb3b53ea2/images/test-classes.png)
+
 
 ## Deciding Models and Model Building 
 _Based on the nature of the problem, decide what algorithms will be suitable and why ? Experiment with different algorithms and get the performance of each algorithm._
@@ -42,11 +50,18 @@ Based on the problem statement and above factors, the following algorithms can b
 1. YOLO Based Model
 
 ### Design of Experiments
-1. Experiment 1 - Convert every image into black and white images. 
-1. Experiment 2 - Ignore all the black and white image.
-1. Experiment 3 - Data Augmentation - using CV2. Horizontal Flip. Shifting position of image, left and right. Skewness. 
+#### Experiment 1 - 
+Convert every image into black and white images. We think changing the image to grey scale would not affect much for this dataset. Since it is about the car and the structure is important. 
+
+#### Experiment 2 - 
+Ignore all the black and white image. We will compare the results with the colored image at a later point of time. 
+
+#### Experiment 3 - 
+Data Augmentation - using CV2. Horizontal Flip. Shifting position of image, left and right. Initially we would start looking into horizontal flip and shifting the position of image. If we are not getting desired results, we would go to the next step of rotating the images, and recalculating the bounding boxes. 
+
 1. Experiment 4 - Class Weights.
-1. Experiment 4 - Multiple Models - CNN, RCNN, YOLO V5.
+<include the diagram here. 
+1. Experiment 5 - Multiple Models - CNN, RCNN, YOLO V5.
 
 ### YOLO
 
