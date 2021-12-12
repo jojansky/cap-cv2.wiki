@@ -76,6 +76,12 @@ Following are the major reasons for choosing Faster R-CNN over RCNN:
 1. R-CNN takes around a minute for each test image, hence cannot be used for real time.
 1. Learning even at the RoI pooling layer.
 
+### Design of Experiments
+1. Convert every image into black and white images. 
+1. Ignore all the black and white image.
+1. Data Augumentation. 
+1. Multiple Models - CNN, RCNN, YOLO V5
+
 ## How to improve your model performance
 _What are the approaches you can take to improve your model? Can you do some feature selection, data manipulation and model improvements._
 
@@ -86,8 +92,3 @@ The model performance could be improved with the following:
 1. For YOLO, we could use different models like V5n, V5s, V5m, V5l, V5x. We have to find the sweet spot between accuracy and inference speed between these models.
 1. Hyper parameter Tuning
 
-### Design of Experiments
-1. Convert every image into black and white images. 
-1. Ignore all the black and white image.
-1. Data Augumentation. 
-1. Multiple Models - CNN, RCNN, YOLO V5
