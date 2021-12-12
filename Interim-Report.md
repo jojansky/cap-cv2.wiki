@@ -89,4 +89,5 @@ The model performance could be improved with the following:
 ### Design of Experiments
 1. Convert every image into black and white images. 
 1. Ignore all the black and white image.
-1. Data Augumentation
+1. Data Augumentation. 
+1. Multiple Models - CNN, RCNN, YOLO V5
