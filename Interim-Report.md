@@ -40,11 +40,20 @@ The dataset has 196 classes.
 
 ### Eyeballing the cars
 
-#### Train Dataset
+#### Train Dataset of images with the bounding boxes
 ![](https://github.com/jojansky/cap-cv2/blob/6dacabcf152d65bce91fa69aa6b35ddb77ad3ab5/images/eyeball-car-train.png)
 
-#### Test Dataset
+#### Test Dataset of images with the bounding boxes
 ![](https://github.com/jojansky/cap-cv2/blob/6dacabcf152d65bce91fa69aa6b35ddb77ad3ab5/images/eyeball-car-test.png)
+
+### Removal of outliers
+We looked into the aspect ratio of the images and their bounding boxes. The images and bounding boxes with extreme aspect ratios could be outliers or an anomaly. Following are the histogram for AR
+
+#### Aspect ratio of Images
+![](https://github.com/jojansky/cap-cv2/blob/558cd68d45cbf512abfd1e366fb13c09a9338e0a/images/aspect-ratio-images.png)
+
+### Aspect ratio of bounding boxes
+![](https://github.com/jojansky/cap-cv2/blob/558cd68d45cbf512abfd1e366fb13c09a9338e0a/images/aspect-ratio-boundingbox.png)
 
 ## Deciding Models and Model Building 
 _Based on the nature of the problem, decide what algorithms will be suitable and why ? Experiment with different algorithms and get the performance of each algorithm._
