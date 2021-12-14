@@ -49,11 +49,9 @@ The dataset has 196 classes.
 ### Removal of outliers
 We looked into the aspect ratio of the images and their bounding boxes. The images and bounding boxes with extreme aspect ratios could be outliers or an anomaly. Following are the histogram for AR
 
-#### Aspect ratio of Images
-![](https://github.com/jojansky/cap-cv2/blob/558cd68d45cbf512abfd1e366fb13c09a9338e0a/images/aspect-ratio-images.png)
-
-#### Aspect ratio of bounding boxes
-![](https://github.com/jojansky/cap-cv2/blob/558cd68d45cbf512abfd1e366fb13c09a9338e0a/images/aspect-ratio-boundingbox.png)
+#### Aspect ratio of Images and bounding boxes
+<img src="https://github.com/jojansky/cap-cv2/blob/558cd68d45cbf512abfd1e366fb13c09a9338e0a/images/aspect-ratio-images.png" width="45%"></img>
+<img src="https://github.com/jojansky/cap-cv2/blob/558cd68d45cbf512abfd1e366fb13c09a9338e0a/images/aspect-ratio-boundingbox.png" width="45%"></img>
 
 ### Inference from EDA
 Following are the inference from EDA:
