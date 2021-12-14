@@ -32,19 +32,16 @@ Following is the approach to the Visualization:
 ### No. of classes
 The dataset has 196 classes.
 
-#### Number of classes in Train Dataset
+#### Number of classes in Train and Test Dataset
 ![Number of classes in Train Dataset](https://github.com/jojansky/cap-cv2/blob/07b4b551d2084c406376052df117b78089b7fba1/images/train-classes.png)
 
-#### Number of classes in Test Dataset
 ![Number of classes in Test Dataset](https://github.com/jojansky/cap-cv2/blob/8163066ae3ed1103482a2dda68b956fdb3b53ea2/images/test-classes.png)
 
 ### Eyeballing the cars
 
 #### Train Dataset of images with the bounding boxes
-![](https://github.com/jojansky/cap-cv2/blob/6dacabcf152d65bce91fa69aa6b35ddb77ad3ab5/images/eyeball-car-train.png)
-
-#### Test Dataset of images with the bounding boxes
-![](https://github.com/jojansky/cap-cv2/blob/6dacabcf152d65bce91fa69aa6b35ddb77ad3ab5/images/eyeball-car-test.png)
+<img src="https://github.com/jojansky/cap-cv2/blob/6dacabcf152d65bce91fa69aa6b35ddb77ad3ab5/images/eyeball-car-train.png" width="45%"></img>
+<img src="https://github.com/jojansky/cap-cv2/blob/6dacabcf152d65bce91fa69aa6b35ddb77ad3ab5/images/eyeball-car-test.png" width="45%"></img>
 
 ### Removal of outliers and anomaly 
 We looked into the aspect ratio of the images and their bounding boxes. The images and bounding boxes with extreme aspect ratios could be outliers or an anomaly. Following are the histogram for AR
