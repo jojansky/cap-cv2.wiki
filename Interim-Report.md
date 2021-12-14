@@ -46,12 +46,30 @@ The dataset has 196 classes.
 #### Test Dataset of images with the bounding boxes
 ![](https://github.com/jojansky/cap-cv2/blob/6dacabcf152d65bce91fa69aa6b35ddb77ad3ab5/images/eyeball-car-test.png)
 
-### Removal of outliers
+### Removal of outliers and anomaly 
 We looked into the aspect ratio of the images and their bounding boxes. The images and bounding boxes with extreme aspect ratios could be outliers or an anomaly. Following are the histogram for AR
 
 #### Aspect ratio of Images and bounding boxes
 <img src="https://github.com/jojansky/cap-cv2/blob/558cd68d45cbf512abfd1e366fb13c09a9338e0a/images/aspect-ratio-images.png" width="45%"></img>
 <img src="https://github.com/jojansky/cap-cv2/blob/558cd68d45cbf512abfd1e366fb13c09a9338e0a/images/aspect-ratio-boundingbox.png" width="45%"></img>
+
+Based on the above diagrams we could infer that there there are few outliers in terms of the aspect ratio of bounding boxes. This could be because of the shape of cars. The sedans and sports cars would have a very different aspect ratio to cars like Minivans, and others. It also could be that the angle of the photographs would cover the entire picture. So the outlier aspect ratios are looked into. 
+
+##### Images with high aspect ratio
+![](https://github.com/jojansky/cap-cv2/blob/f01ec5349c403495a31f75d41d9906d4a0045c5e/images/eyeball-car-high-aspect-ratio.png)
+
+##### Images with low aspect ratio
+![](https://github.com/jojansky/cap-cv2/blob/f01ec5349c403495a31f75d41d9906d4a0045c5e/images/eyeball-car-low-aspect-ratio.png)
+
+From the above we could see that though these are outliers, they are not wrongly classified. Just that the images are different and different angles. We have chosen to include them, since there is a chance we could similar objects during testing. 
+
+#### Scatter plot for h and w
+Scatter plot for h and w would provide us a way to see if there are outliers. 
+![](https://github.com/jojansky/cap-cv2/blob/f01ec5349c403495a31f75d41d9906d4a0045c5e/images/scatter-plot-hw.png)
+
+#### Histogram of area of the bounding box
+Histogram for area.
+![](https://github.com/jojansky/cap-cv2/blob/f01ec5349c403495a31f75d41d9906d4a0045c5e/images/histogram-area.png)
 
 ### Inference from EDA
 Following are the inference from EDA:
@@ -81,7 +99,6 @@ Ignore all the black and white image. We will compare the results with the color
 Data Augmentation - using CV2. Horizontal Flip. Shifting position of image, left and right. Initially we would start looking into horizontal flip and shifting the position of image. If we are not getting desired results, we would go to the next step of rotating the images, and recalculating the bounding boxes. 
 
 1. Experiment 4 - Class Weights.
-<include the diagram here. 
 1. Experiment 5 - Multiple Models - CNN, RCNN, YOLO V5.
 
 ### Custom CNN
