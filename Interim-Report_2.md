@@ -128,17 +128,19 @@ In this model, we have added two output sub networks from VGG output - one class
 
 We will compare the results with the state of the art models like SSD, YOLO and Faster RCNN.
 
-VGG-16 is used as backbone model for this experiment. <to include the diagram>
+VGG-16 is used as backbone model for this experiment.
 
-## Performance of the custom CNN model
+![](https://github.com/jojansky/cap-cv2/blob/9deeefe6180243a3b69722f6e1b561d5b10eb228/images/custom_cnn.png)
 
-<to include the diagram>
+### Performance of the custom CNN model
+
+![](https://github.com/jojansky/cap-cv2/blob/9deeefe6180243a3b69722f6e1b561d5b10eb228/images/custom_cnn_loss_diagram.png)
 
 ### SSD Mobilenet v1 coco based car detection model
 
 SSD (Single Shot MultiBox Detector) is a popular algorithm in object detection. It’s generally faster than Faster RCNN. The SSD architecture is a single convolution network that learns to predict bounding box locations and classify these locations in one pass. Hence, SSD can be trained end-to-end. The SSD network consists of base architecture (MobileNet in this case) followed by several convolution layers:
 
-<image>
+![](https://github.com/jojansky/cap-cv2/blob/9deeefe6180243a3b69722f6e1b561d5b10eb228/images/SSD_Mobilenet.png)
 
 By using SSD, we only need to take one single shot to detect multiple objects within the image, while regional proposal network (RPN) based approaches such as R-CNN series that need two shots, one for generating region proposals, one for detecting the object of each proposal. Thus, SSD is much faster compared with two-shot RPN-based approaches. 
 
