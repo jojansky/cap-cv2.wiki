@@ -10,7 +10,7 @@ _Briefly describe your problem methodology. Include information about the salien
 _Describe the steps you took to solve the problem. What did you find at each stage, and how did it inform the next steps? Build up to the final solution._
 
 ## 4.Model evaluation
-_Describe the final model in detail. What was the objective, what parameters were prominent, and how did you evaluate the success of your models? _
+_Describe the final model in detail. What was the objective, what parameters were prominent, and how did you evaluate the success of your models?_
 
 ## 5.Comparison to benchmark
 _How does your final solution compare to the benchmark you laid out at the outset? Did you improve on the benchmark? Why or why not?_
