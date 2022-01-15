@@ -17,10 +17,33 @@ This application be used to identify cars from images that has application acros
 ### Data
 The data used is the Stanford Car Data. The Cars dataset contains 16,185 images of 196 classes of cars. The data is split into 8,144 training images and 8,041 testing images, where each class has been split roughly in a 50-50 split. Classes are typically at the level of Make, Model, Year, e.g. 2012 Tesla Model S or 2012 BMW M3 coupe.
 
+### Findings
+
 
 ## 2.Overview of the final process. 
 _Briefly describe your problem methodology. Include information about the salient features of your  data,  data  pre-processing  steps,  the  algorithms  you  used  and  how  you  combined techniques._
 
+The problem is a object detection problem. Where provided an image with the object the model would detect the object and classify it within the 192 classes it is trained on. It would draw a bounding box around the object. 
+
+### Methodology
+
+#### Exploratory Data Analysis
+To start with the data is analyzed. The data is analyzed statistically to ascertain the following:
+* Identify the number of classes present. 
+* The amount of data present for each of the class provided. 
+* Anomaly in the data. 
+* The different sizes of the images present.
+
+####  Salient Features of the data
+* 196 
+
+#### Data Pre-processing 
+
+#### Algorithms used
+Since this is a object detection problem following algorithms were used: 
+* CNN (Control Algorithm)
+* RCNN (Two step approach)
+* YOLO V5 (One shot Detection)
 
 
 ## 3.Step-by-step walk through the solution
