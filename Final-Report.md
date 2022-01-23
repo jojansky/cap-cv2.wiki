@@ -203,7 +203,10 @@ Hyper parameter tuning of the YOLOV5 was planned, however it was not required be
 
 ### Integrating the model with a GUI
 Flask based front end was chosen for the GUI. The GUI was purposefully kept simple to demonstrate the model. The flask application contained the following: 
-1. 
+1. A simple form that would input an image. 
+2. The image input is processed using the backend server. 
+3. Then the image is input into the model. 
+4. The output is displayed as the result.
 
 
 ## 4.Model evaluation
