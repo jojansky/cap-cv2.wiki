@@ -242,4 +242,17 @@ _What are the limitations of your solution? Where does your model fall short in 
 ## 9.Closing Reflections
 _What have you learned from the process? What you do differently next time?_
 
-The importance is the data, and the amount of processing power required to do the computation. 
+The importance is the data, and the amount of processing power required to do the computation.
+
+
+Major learnings from the process:
+1. The process and the methodology is very important to identifying the best model.
+1. The processing power required to process around 16k images is non trivial. 
+1. Significant budget must be appropriated for quality hardware, or a GPU based cloud solution. 
+1. Deployment of the model is equally important to provide a better experience to the user. Hence, metrics related to real time processing like inference speed must be one of the important parameters tracked. 
+1. Single shot methods like YOLOV5 provides comparatively better performance compared to the other algorithms available.
+1. A two tiered approach could be used in the future. Since the images under each class was not same, there could be a two tiered approach, where a model would classify the images which has high data, and if there is no match it is passed across to another model that detects the object among classes that has less data. 
+
+
+Following things would be done differently.
+1. Choose an algorithm earlier in the process. Ideally before tuning the algorithms. This would essentially mean that more experimentations could be done  to choose the best hyperparameter as well as the best pre-trained model for the algorithm. Though this might not provide marginal gains, however it would be able to give a further better model. 
