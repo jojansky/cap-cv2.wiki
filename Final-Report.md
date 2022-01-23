@@ -160,20 +160,24 @@ PCA decomposition was used to compress the image during training. Following is a
 
 ![](https://github.com/jojansky/cap-cv2/blob/3d939498d906e11f624ef7b31d9cfd17b78e71b4/images/PCA-original-image.jpg)
 
-The image is further split into each of its channel. The image channels are shown below: 
+The image is further split into each of its channel. The image channels are shown below:
+
 ![](https://github.com/jojansky/cap-cv2/blob/3d939498d906e11f624ef7b31d9cfd17b78e71b4/images/PCA-bgr-channel.jpg)
 
 For each of the channel the PCA for n=50 is performed. The eigen values and the variance explained is plotted for each of the channel: 
+
 ![](https://github.com/jojansky/cap-cv2/blob/3d939498d906e11f624ef7b31d9cfd17b78e71b4/images/PCA-bgr-eigenvalue.jpg)
 
 This might be different for each image. However, with n=50 most of the variance is explained. This would be true for images similar in nature. Hence n=50 is used since it provides a margin of safety. 
 
-The following image shows the before and after of the above image compressed with PCA. As can be seen there is not much of a visible difference. 
+The following image shows the before and after of the above image compressed with PCA. As can be seen there is not much of a visible difference.
+
 ![](https://github.com/jojansky/cap-cv2/blob/3d939498d906e11f624ef7b31d9cfd17b78e71b4/images/PCA-before-after.jpg)
 
-
+The advantage of using PCA is that it reduces the training time. With YOLOV5, PCA provided a 10x improvement in processing time. Without PCA 20 runs took  as much time as 200 runs with PCA. 
 
 #### Dividing into train and validate
+The training image set is divided into train and validate with a ratio of 80:20. This validation set is used during the training. YOLOV5 requires that al the image to be considered for validation be moved to a specific validation folder. The images are moved. The path for the images are then configured. 
 
 #### 
 ### Identifying algorithms 
