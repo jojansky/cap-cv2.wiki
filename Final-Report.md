@@ -182,10 +182,28 @@ The training image set is divided into train and validate with a ratio of 80:20.
 
 #### 
 ### Identifying algorithms 
-that can be tested based on the data available and the solution space - object detection. 
-### Tune the model for higher accuracy. The parameters used were - accuracy, mAP, and inference time.
-### Integrating the model with a GUI
+As explained earlier in detail, the algorithms were identified based on the problem space (object detection).
 
+### Model Training 
+Initial model training was done for all the algorithms identified. Based on the initial model training, the algorithms were selected for final tuning. In the first pass the SSD and the CNN model was way below the benchmark of 90% accuracy chosen. 
+
+Though SSD and CNN made use of the augmented dataset still their improved performance was under the accuracy benchmark. Hence the two algorithms were dropped. 
+
+Both YOLOV5 and RCNN algorithm were chosen for further optimizations. YOLOV5 had shown great progress in the initial stages itself.
+
+### Tune the model for higher accuracy. The parameters used were - accuracy, mAP, and inference time.
+
+YOLOV5 was initially trained with 160 sized image, and epoch of less than 100. However, the model did not perform well, and was below the benchmark. 
+
+Hence the size of the image was increased to 224. The epoch was also increased to 300. This provided an accuracy greater than the benchmark. 
+
+Hyper parameter tuning of the YOLOV5 was planned, however it was not required because of the following: 
+1. The baseline performance was reached with the smallest pre-trained model (YOLOV5s)
+2. Since the dataset was huge, it took huge amount of computational power to perform the experiments. The cloud GPU was exhausted. Hence better hardware must be used used for hyper parameter training.
+
+### Integrating the model with a GUI
+Flask based front end was chosen for the GUI. The GUI was purposefully kept simple to demonstrate the model. The flask application contained the following: 
+1. 
 
 
 ## 4.Model evaluation
