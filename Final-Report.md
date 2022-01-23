@@ -37,36 +37,57 @@ The methodology as defined we had identified in the interim report is to go thro
 1. Exploratory Data Analysis 
 1. Pre-processing the data 
 1. Identifying algorithms that can be tested based on the data available and the solution space - object detection. 
-1. Designing experiments to tune the model for higher accuracy
+1. Designing experiments to tune the model for higher accuracy. The parameters used were - accuracy, mAP, and inference time.
 1. Integrating the model with a GUI
 
-
-#### Exploratory Data Analysis
+### Exploratory Data Analysis
 To start with the data is analyzed. The data is analyzed statistically to ascertain the following:
 * Identify the number of classes present. 
 * The amount of data present for each of the class provided. 
 * Anomaly in the data. 
 * The different sizes of the images present.
 
-####  Salient Features of the data
+###  Salient Features of the data
 * 196 classes
 * 16,185 images
 * 8,144 training images
 * 8,041 testing images
 
-#### Data Pre-processing 
-Since this is an image data, the techniques applicable for image processing were take up. The major pre-processing steps were:
+### Data Pre-processing 
+Since this is an image data, the techniques applicable for image processing were taken up. The major pre-processing steps were:
 1. Augmenting data - Horizontal flip, blurring the images, adding noise to the image, and rotation of the images to a slight degree.
 1. PCA - We compressed the image using PCA. We took the n=50 since that provided the best trade-off.
+1. Images were moved into the folder structure required for YOLO. 
+1. YOLO algorithm required that labels were generated as a text file. 
+1. YOLO also required the bounding box co-ordinate to be normalized starting x,y offset, and normalized height and width offset.
 1. Driving training images into train and validation split. We used 20% of training data for validation. 
 
-#### Algorithms used
+### Algorithms used
 Since this is a object detection problem following algorithms were used: 
-* CNN (Control Algorithm)
-* RCNN (Two step approach)
-* YOLO V5 (One shot Detection)
+#### CNN (Control Algorithm) - 
+CNN is used a custom CNN object detection model. This is a vanilla model. This as a baseline model for further experiments. In this model, we have added two output sub networks from VGG output - one classification network for predicting the class and one regression network for predicting bounding box.
 
-## 3.Step-by-step walk through the solution
+#### SSD - 
+SSD (Single Shot MultiBox Detector) is a popular algorithm in object detection. It’s generally faster than Faster RCNN. The SSD architecture is a single convolution network that learns to predict bounding box locations and classify these locations in one pass. Hence, SSD can be trained end-to-end. The SSD network consists of base architecture (MobileNet in this case) followed by several convolution layers:
+![](images/SSD_Mobilenet.png)
+
+#### Faster RCNN (Two step approach) - 
+Following are the major reasons for choosing Faster R-CNN over RCNN:
+1. R-CNN would need to classify 2000 region proposals.
+1. R-CNN takes around a minute for each test image, hence cannot be used for real time.
+1. Learning even at the RoI pooling layer.
+
+#### YOLO V5 (One shot Detection) - YOLO is a state of art algorithm for object detection. This is the fastest and accurate object detection algorithm. This is because it is oneshot learning algorithm. It skips the region proposals layer.
+
+For this project we need an algorithm to work in real time, rather than batch processing, hence speed is significant.
+
+The biggest draw back of YOLO is that it cannot detect small and very small images. However, in the dataset we have cars which occupy more than one grid of YOLO. Hence, this drawback is not significant with YOLO.
+
+
+We tested multiple algorithms to obtain the best model that would satisfy the parameters that we had identified. We have worked with TensorFlow object detection API for RCNN and SSD. We have pyTorch based API for YOLO.
+
+
+## 3.Step-by-step walk through of the solution
 _Describe the steps you took to solve the problem. What did you find at each stage, and how did it inform the next steps? Build up to the final solution._
 
 
