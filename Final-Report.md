@@ -3,7 +3,7 @@
 ## 1.Summary of problem statement, data and findings
 _Every  good  abstract  describes  briefly  what  was  intended  at  the  outset,  and  summarizes findings and implications._
 
-The objective of this project is to build a car classification and detection model with GUI. When an image is input through the GUI, the model would draw a bounding box and provide information about the make and the model of the car. The dataset used to train the model is Stanford Car Dataset. It contains multiple attributes about the car that can be used to classify it.
+The objective of this project is to build a car classification and detection model with GUI. When an image is input through the GUI, the model would draw a bounding box and provide information about the make and the model of the car. The dataset used to train the model is Stanford Car Dataset. It contains multiple attributes about the car that can be used to detect the class of the car in the image.
 
 This application be used to identify cars from images that has application across different fields like -
 
@@ -15,10 +15,17 @@ This application be used to identify cars from images that has application acros
 6. Car Garage - Car Garage door manufactures could implement this model, to understand the type of the cars and track it centrally.
 
 ### Data
-The data used is the Stanford Car Data. The Cars dataset contains 16,185 images of 196 classes of cars. The data is split into 8,144 training images and 8,041 testing images, where each class has been split roughly in a 50-50 split. Classes are typically at the level of Make, Model, Year, e.g. 2012 Tesla Model S or 2012 BMW M3 coupe.
+The data used is the Stanford Car Data. The Cars dataset contains 16,185 images of 196 classes of cars. The data is split into 8,144 training images and 8,041 testing images. The testing and the training images have been split roughly in a 50-50 split. Classes are typically at the level of Make, Model, Year, e.g. 2012 Tesla Model S or 2012 BMW M3 coupe.
 
 ### Findings
+#### Generic Findings: 
+1. Accuracy of 92% has been reached with YOLO. 
+1. The model can be exported to integrate with a flask front end, and can be deployed in servers. 
 
+#### Specific Findings:
+1. PCA improves the speed of the training. The accuracy is not reduced. 
+1. Data Augmentation improves the accuracy of the model. 
+1. YOLOv5 provides a better accuracy and faster interpretation time. 
 
 ## 2.Overview of the final process. 
 _Briefly describe your problem methodology. Include information about the salient features of your  data,  data  pre-processing  steps,  the  algorithms  you  used  and  how  you  combined techniques._
