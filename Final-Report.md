@@ -33,6 +33,13 @@ _Briefly describe your problem methodology. Include information about the salien
 The problem is a object detection problem. Where provided an image with the object the model would detect the object and classify it within the 192 classes it is trained on. It would draw a bounding box around the object. 
 
 ### Methodology
+The methodology as defined we had identified in the interim report is to go through the following steps: 
+1. Exploratory Data Analysis 
+1. Pre-processing the data 
+1. Identifying algorithms that can be tested based on the data available and the solution space - object detection. 
+1. Designing experiments to tune the model for higher accuracy
+1. Integrating the model with a GUI
+
 
 #### Exploratory Data Analysis
 To start with the data is analyzed. The data is analyzed statistically to ascertain the following:
@@ -42,16 +49,22 @@ To start with the data is analyzed. The data is analyzed statistically to ascert
 * The different sizes of the images present.
 
 ####  Salient Features of the data
-* 196 
+* 196 classes
+* 16,185 images
+* 8,144 training images
+* 8,041 testing images
 
 #### Data Pre-processing 
+Since this is an image data, the techniques applicable for image processing were take up. The major pre-processing steps were:
+1. Augmenting data - Horizontal flip, blurring the images, adding noise to the image, and rotation of the images to a slight degree.
+1. PCA - We compressed the image using PCA. We took the n=50 since that provided the best trade-off.
+1. Driving training images into train and validation split. We used 20% of training data for validation. 
 
 #### Algorithms used
 Since this is a object detection problem following algorithms were used: 
 * CNN (Control Algorithm)
 * RCNN (Two step approach)
 * YOLO V5 (One shot Detection)
-
 
 ## 3.Step-by-step walk through the solution
 _Describe the steps you took to solve the problem. What did you find at each stage, and how did it inform the next steps? Build up to the final solution._
