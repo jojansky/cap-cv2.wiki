@@ -151,9 +151,10 @@ Following are the inference from EDA:
 4. The aspect ratios of the bounding boxes fall in the range of 1.0 to 3.5. The reason for the variance of this bounding box could be 
    because of the nature of the cars. For ex. Sedans and sports cars would have a higher width to height ratio compared to hatchbacks.
 
-### Pre-processing the data
+### B. Pre-processing the data
 #### Folder Structure
-The folder structure 
+The folder structure that is provided in the input needs to be converted to the folder structures required by the TensorFlow API, and YOLOV5 algorithm. This is very important step to ensure the algorithms function as prescribed.
+
 
 #### PCA
 PCA decomposition was used to compress the image during training. Following is an original image that is used for PCA decomposition
