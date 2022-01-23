@@ -62,9 +62,9 @@ Since this is an image data, the techniques applicable for image processing were
 1. YOLO also required the bounding box co-ordinate to be normalized starting x,y offset, and normalized height and width offset.
 1. Driving training images into train and validation split. We used 20% of training data for validation. 
 
-### 1) Algorithms used
+### Algorithms used
 Since this is a object detection problem following algorithms were used: 
-#### CNN (Control Algorithm) - 
+#### 1) CNN (Control Algorithm) - 
 CNN is used a custom CNN object detection model. This is a vanilla model. This as a baseline model for further experiments. In this model, we have added two output sub networks from VGG output - one classification network for predicting the class and one regression network for predicting bounding box.
 
 #### 2) SSD - 
