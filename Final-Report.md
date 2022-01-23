@@ -62,22 +62,24 @@ Since this is an image data, the techniques applicable for image processing were
 1. YOLO also required the bounding box co-ordinate to be normalized starting x,y offset, and normalized height and width offset.
 1. Driving training images into train and validation split. We used 20% of training data for validation. 
 
-### Algorithms used
+### 1) Algorithms used
 Since this is a object detection problem following algorithms were used: 
 #### CNN (Control Algorithm) - 
 CNN is used a custom CNN object detection model. This is a vanilla model. This as a baseline model for further experiments. In this model, we have added two output sub networks from VGG output - one classification network for predicting the class and one regression network for predicting bounding box.
 
-#### SSD - 
+#### 2) SSD - 
 SSD (Single Shot MultiBox Detector) is a popular algorithm in object detection. It’s generally faster than Faster RCNN. The SSD architecture is a single convolution network that learns to predict bounding box locations and classify these locations in one pass. Hence, SSD can be trained end-to-end. The SSD network consists of base architecture (MobileNet in this case) followed by several convolution layers:
 ![](images/SSD_Mobilenet.png)
 
-#### Faster RCNN (Two step approach) - 
+#### 3) Faster RCNN (Two step approach) - 
 Following are the major reasons for choosing Faster R-CNN over RCNN:
 1. R-CNN would need to classify 2000 region proposals.
 1. R-CNN takes around a minute for each test image, hence cannot be used for real time.
 1. Learning even at the RoI pooling layer.
 
-#### YOLO V5 (One shot Detection) - YOLO is a state of art algorithm for object detection. This is the fastest and accurate object detection algorithm. This is because it is oneshot learning algorithm. It skips the region proposals layer.
+#### 4) YOLO V5 (One shot Detection) - 
+
+YOLO is a state of art algorithm for object detection. This is the fastest and accurate object detection algorithm. This is because it is oneshot learning algorithm. It skips the region proposals layer.
 
 For this project we need an algorithm to work in real time, rather than batch processing, hence speed is significant.
 
@@ -89,6 +91,70 @@ We tested multiple algorithms to obtain the best model that would satisfy the pa
 
 ## 3.Step-by-step walk through of the solution
 _Describe the steps you took to solve the problem. What did you find at each stage, and how did it inform the next steps? Build up to the final solution._
+
+### A. Exploratory Data Analysis
+
+#### Number of classes in Train and Test Dataset
+
+In the train dataset, we have 8144 pictures of cars and in the test dataset, we have 8041 pictures of cars.
+
+<img src="https://github.com/jojansky/cap-cv2/blob/07b4b551d2084c406376052df117b78089b7fba1/images/train-classes.png" width="45%"></img>
+<img src="https://github.com/jojansky/cap-cv2/blob/8163066ae3ed1103482a2dda68b956fdb3b53ea2/images/test-classes.png" width="45%"></img>
+
+#### Eyeballing the cars
+
+##### Train Dataset of images with the bounding boxes
+
+![](https://github.com/jojansky/cap-cv2/blob/6dacabcf152d65bce91fa69aa6b35ddb77ad3ab5/images/eyeball-car-train.png)
+
+![](https://github.com/jojansky/cap-cv2/blob/6dacabcf152d65bce91fa69aa6b35ddb77ad3ab5/images/eyeball-car-test.png)
+
+#### Removal of outliers and anomaly
+
+We looked into the aspect ratio of the images and their bounding boxes. The images and bounding boxes with extreme aspect ratios could be outliers or an anomaly. Following are the histogram for Aspect Ratio(AR)
+
+##### Aspect ratio of Images and bounding boxes
+
+<img src="https://github.com/jojansky/cap-cv2/blob/558cd68d45cbf512abfd1e366fb13c09a9338e0a/images/aspect-ratio-images.png" width="45%"></img>
+<img src="https://github.com/jojansky/cap-cv2/blob/558cd68d45cbf512abfd1e366fb13c09a9338e0a/images/aspect-ratio-boundingbox.png" width="45%"></img>
+
+Based on the above diagrams we could infer that there there are few outliers in terms of the aspect ratio of bounding boxes. This could be because of the shape of cars. The sedans and sports cars would have a very different aspect ratio to cars like Minivans, and others. It also could be that the angle of the photographs would cover the entire picture. So the outlier aspect ratios are looked into.
+
+##### Images with high aspect ratio
+
+![](https://github.com/jojansky/cap-cv2/blob/f01ec5349c403495a31f75d41d9906d4a0045c5e/images/eyeball-car-high-aspect-ratio.png)
+
+##### Images with low aspect ratio
+
+![](https://github.com/jojansky/cap-cv2/blob/f01ec5349c403495a31f75d41d9906d4a0045c5e/images/eyeball-car-low-aspect-ratio.png)
+
+From the above we could see that though these are outliers, they are not wrongly classified. Just that the images are different and different angles. We have chosen to include them, since there is a chance we could detect similar objects during testing.
+
+##### Scatter plot for h and w
+
+Scatter plot for h and w would provide us a way to see if there are outliers.
+![](https://github.com/jojansky/cap-cv2/blob/f01ec5349c403495a31f75d41d9906d4a0045c5e/images/scatter-plot-hw.png)
+
+##### Histogram of area of the bounding box
+
+Histogram for area.
+![](https://github.com/jojansky/cap-cv2/blob/f01ec5349c403495a31f75d41d9906d4a0045c5e/images/histogram-area.png)
+
+#### Inference from EDA
+
+Following are the inference from EDA:
+
+1. We have class imbalance, need to do data augmentation of minority classes.
+2. We have both black and white and colored images.
+3. We have images with different aspect ratios. Most of the images lie 1.3 and 2.0. when we resize the image for model training, we need 
+   to take care of maintaining the high aspect ratio.
+4. The aspect ratios of the bounding boxes fall in the range of 1.0 to 3.5. The reason for the variance of this bounding box could be 
+   because of the nature of the cars. For ex. Sedans and sports cars would have a higher width to height ratio compared to hatchbacks.
+
+1. Pre-processing the data 
+1. Identifying algorithms that can be tested based on the data available and the solution space - object detection. 
+1. Designing experiments to tune the model for higher accuracy. The parameters used were - accuracy, mAP, and inference time.
+1. Integrating the model with a GUI
 
 
 
