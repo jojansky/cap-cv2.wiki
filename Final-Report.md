@@ -211,15 +211,22 @@ Flask based front end was chosen for the GUI. The GUI was purposefully kept simp
 
 ## 4.Model evaluation
 _Describe the final model in detail. What was the objective, what parameters were prominent, and how did you evaluate the success of your models?_
-
+The following parameters were used for model evaluation:
+1. mAP .95 etc. 
 
 
 ## 5.Comparison to benchmark
 _How does your final solution compare to the benchmark you laid out at the outset? Did you improve on the benchmark? Why or why not?_
+As explained the model did achieve the benchmark that was laid out on the outset. There is scope for further improvement of the model. 
+The model could be tuned for the hyper parameters. Following were the reasons for not tuning the model further: 
+1. The baseline performance was reached with the smallest pre-trained model (YOLOV5s)
+2. Since the dataset was huge, it took huge amount of computational power to perform the experiments. The cloud GPU was exhausted. Hence better hardware must be used used for hyper parameter training.
+
 
 ## 6.Visualizations
 _In   addition   to   quantifying   your   model   and   the   solution,   please   include   all   relevant visualizations that support the ideas/insights that you gleaned from the data._
 
+Visualizations could include all the image from the output run in YOLOV5. 
 
 
 ## 7.Implications
