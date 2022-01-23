@@ -151,10 +151,31 @@ Following are the inference from EDA:
 4. The aspect ratios of the bounding boxes fall in the range of 1.0 to 3.5. The reason for the variance of this bounding box could be 
    because of the nature of the cars. For ex. Sedans and sports cars would have a higher width to height ratio compared to hatchbacks.
 
-1. Pre-processing the data 
-1. Identifying algorithms that can be tested based on the data available and the solution space - object detection. 
-1. Designing experiments to tune the model for higher accuracy. The parameters used were - accuracy, mAP, and inference time.
-1. Integrating the model with a GUI
+### Pre-processing the data
+#### Folder Structure
+The folder structure 
+
+#### PCA
+PCA decomposition was used to compress the image during training. Following is an original image that is used for PCA decomposition: 
+![](images/PCA-original-image.jpg)
+
+The image is further split into each of its channel. The image channels are shown below: 
+![](images/PCA-bgr-channel.jpg)
+
+For each of the channel the PCA for n=50 is performed. The eigen values and the variance explained is plotted for each of the channel: 
+![](images/PCA-bgr-eigenvalue.jpg)
+
+This might be different for each image. However, with n=50 most of the variance is explained. This would be true for images similar in nature. Hence n=50 is used since it provides a margin of safety. 
+
+The 
+
+#### Dividing into train and validate
+
+#### 
+### Identifying algorithms 
+that can be tested based on the data available and the solution space - object detection. 
+### Tune the model for higher accuracy. The parameters used were - accuracy, mAP, and inference time.
+### Integrating the model with a GUI
 
 
 
