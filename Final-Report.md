@@ -1,7 +1,6 @@
 # FINAL REPORT
 
 ## 1.Summary of problem statement, data and findings
-_Every  good  abstract  describes  briefly  what  was  intended  at  the  outset,  and  summarizes findings and implications._
 
 The objective of this project is to build a car classification and detection model with GUI. When an image is input through the GUI, the model would draw a bounding box and provide information about the make and the model of the car. The dataset used to train the model is Stanford Car Dataset. It contains multiple attributes about the car that can be used to detect the class of the car in the image.
 
@@ -28,8 +27,6 @@ The data used is the Stanford Car Data. The Cars dataset contains 16,185 images 
 1. YOLOv5 provides a better accuracy and faster interpretation time. 
 
 ## 2.Overview of the final process. 
-_Briefly describe your problem methodology. Include information about the salient features of your  data,  data  pre-processing  steps,  the  algorithms  you  used  and  how  you  combined techniques._
-
 The problem is an object detection problem. A model is trained to detect within the 196 classes it is trained on. When an image is provided with the car object, the model would detect the object and classify it within the 196 classes it is trained on. It would also draw a bounding box around the object. 
 
 ### Methodology
@@ -92,7 +89,6 @@ We tested multiple algorithms to obtain the best model that would satisfy the pa
 
 
 ## 3.Step-by-step walk through of the solution
-_Describe the steps you took to solve the problem. What did you find at each stage, and how did it inform the next steps? Build up to the final solution._
 
 ### A. Exploratory Data Analysis
 
@@ -212,8 +208,6 @@ Flask based front end was chosen for the GUI. The GUI was purposefully kept simp
 
 
 ## 4.Model evaluation
-_Describe the final model in detail. What was the objective, what parameters were prominent, and how did you evaluate the success of your models?_
-
 
 We have decided on the final model after evaluating the following:
 
@@ -281,7 +275,6 @@ Epoch   gpu_mem       box       obj       cls    labels  img_size
 
 
 ## 5.Comparison to benchmark
-_How does your final solution compare to the benchmark you laid out at the outset? Did you improve on the benchmark? Why or why not?_
 As explained the model did achieve the benchmark that was laid out on the outset. There is scope for further improvement of the model. 
 The model could be tuned for the hyper parameters. Following were the reasons for not tuning the model further: 
 1. The baseline performance was reached with the smallest pre-trained model (YOLOV5s)
@@ -327,7 +320,6 @@ Following are the train and validation set results achieved with YOLOV5:
 
 
 ## 7.Implications
-_How   does   your   solution   affect   the   problem   in   the   domain   or   business?   What recommendations would you make, and with what level of confidence?_
 
 Following two use case to explain the implication of the model on the business domain. 
 
@@ -344,14 +336,13 @@ However, with this model, that can be automated. This will lead to quicker servi
 The current solution will give 90 +/-5 level of confidence.
 
 ## 8.Limitations
-_What are the limitations of your solution? Where does your model fall short in the real world? What can you do to enhance the solution?_
 1. The accuracy of the model is around 92% . This would be fine for many use cases identified earlier. However, if the use case demands higher accuracy, then further tuning of the model is required or we can use multi-stage detection algorithm like faster RCNN.
 1. One class per image would be detected. Since the input contained only one classification for each image, the training was done on single classification per each image.
+1. The classifier works on the 196 models that it is trained on. There would be other types of cars, for which the model would not return a result.
 
 ## 9.Closing Reflections
 
-The importance is the data, and the amount of processing power required to do the computation.
-
+The importance of the project was in coming up with the model, by understanding the business case, the data provided, the algorithms available and the processing power for the computation.
 
 Major learnings from the process:
 1. The process and the methodology is very important to identifying the best model.
@@ -360,7 +351,6 @@ Major learnings from the process:
 1. Deployment of the model is equally important to provide a better experience to the user. Hence, metrics related to real time processing like inference speed must be one of the important parameters tracked. 
 1. Single shot methods like YOLOV5 provides comparatively better performance compared to the other algorithms available.
 1. A two tiered approach could be used in the future. Since the images under each class was not same, there could be a two tiered approach, where a model would classify the images which has high data, and if there is no match it is passed across to another model that detects the object among classes that has less data. 
-
 
 Following things would be done differently.
 1. Choose an algorithm earlier in the process. Ideally before tuning the algorithms. This would essentially mean that more experimentations could be done  to choose the best hyperparameter as well as the best pre-trained model for the algorithm. Though this might not provide marginal gains, however it would be able to give a further better model. 
