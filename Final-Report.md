@@ -189,7 +189,7 @@ Initial model training was done for all the algorithms identified. Based on the 
 
 Though SSD and CNN made use of the augmented dataset still their improved performance was under the accuracy benchmark. Hence the two algorithms were dropped. 
 
-Both YOLOV5 and RCNN algorithm were chosen for further optimizations. YOLOV5 had shown great progress in the initial stages itself.
+Both YOLOV5 and RCNN algorithm were chosen for further optimizations. YOLOV5 had shown great progress in the initial stages itself. Also, YOLOV5 algorithm is computationally faster than RCNN and is also giving good accuracy. So, we have chosen YOLOV5 as our final model for the given problem statement.
 
 ### Tune the model for higher accuracy. The parameters used were - accuracy, mAP, and inference time.
 
@@ -224,9 +224,8 @@ The model could be tuned for the hyper parameters. Following were the reasons fo
 
 
 ## 6.Visualizations
-_In   addition   to   quantifying   your   model   and   the   solution,   please   include   all   relevant visualizations that support the ideas/insights that you gleaned from the data._
-
-Visualizations could include all the image from the output run in YOLOV5. 
+Following are the train and validation set results achieved with YOLOV5:
+ 
 
 
 ## 7.Implications
