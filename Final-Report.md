@@ -215,8 +215,42 @@ The following parameters were used for model evaluation:
 1. mAP .95 etc. 
 
 We have decided on the final model after evaluating the following:
-1. mAP .
+1. The learning rate
+2. Loss
+3. mAP
+Following table illustrates the loss from multiple different algorithms:
+|            | SSD  | Faster RCNN | YOLOV5 |
+|------------|------|-------------|--------|
+| Total Loss | 0.32 | .9          | .03    |
+| mAP@.5     | -    | 0           | 0.871  |
+| mAP@.5:.95 | -    | 0           | 0.798  |
 
+### Learning Rate SSD Mobile Net
+Step 25100 per-step time 0.647s
+INFO:tensorflow:{'Loss/classification_loss': 0.21411954,
+ 'Loss/localization_loss': 0.020920731,
+ 'Loss/regularization_loss': 0.09270904,
+ 'Loss/total_loss': 0.3277493,
+ 'learning_rate': 0.041025713}
+
+### Learning Rate Faster RCNN
+INFO:tensorflow:Step 81300 per-step time 0.385s
+I0123 16:02:19.061013 140287364614016 model_lib_v2.py:707] Step 81300 per-step time 0.385s
+INFO:tensorflow:{'Loss/BoxClassifierLoss/classification_loss': 0.00025892313,
+ 'Loss/BoxClassifierLoss/localization_loss': 0.0,
+ 'Loss/RPNLoss/localization_loss': 0.42648917,
+ 'Loss/RPNLoss/objectness_loss': 0.54572624,
+ 'Loss/regularization_loss': 0.0,
+ 'Loss/total_loss': 0.97247434,
+ 'learning_rate': 0.014088149}
+
+### Learning Rate and mAP YOLOV5
+Epoch   gpu_mem       box       obj       cls    labels  img_size
+   145/199     1.73G   0.01598  0.007501   0.03879        54       224: 100% 204/204 [02:33<00:00,  1.33it/s]
+               Class     Images     Labels          P          R     mAP@.5 mAP@.5:.95: 100% 26/26 [00:15<00:00,  1.68it/s]
+                 all       1629       1629      0.808      0.813      0.871      0.798
+
+Based on the above model we can see tha t
 
 ## 5.Comparison to benchmark
 _How does your final solution compare to the benchmark you laid out at the outset? Did you improve on the benchmark? Why or why not?_
