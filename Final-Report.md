@@ -225,7 +225,7 @@ The model could be tuned for the hyper parameters. Following were the reasons fo
 
 ## 6.Visualizations
 Following are the train and validation set results achieved with YOLOV5:
- 
+
 
 
 ## 7.Implications
@@ -239,7 +239,6 @@ _What are the limitations of your solution? Where does your model fall short in 
 
 
 ## 9.Closing Reflections
-_What have you learned from the process? What you do differently next time?_
 
 The importance is the data, and the amount of processing power required to do the computation.
 
