@@ -219,6 +219,8 @@ We have decided on the final model after evaluating the following:
 2. Loss
 3. mAP
 Following table illustrates the loss from multiple different algorithms:
+
+
 |            | SSD  | Faster RCNN | YOLOV5 |
 |------------|------|-------------|--------|
 | Total Loss | 0.32 | .9          | .03    |
@@ -250,7 +252,9 @@ Epoch   gpu_mem       box       obj       cls    labels  img_size
                Class     Images     Labels          P          R     mAP@.5 mAP@.5:.95: 100% 26/26 [00:15<00:00,  1.68it/s]
                  all       1629       1629      0.808      0.813      0.871      0.798
 
-Based on the above model we can see tha t
+Based on the above model we can see that YOLOV5 has the best accuracy. 
+
+
 
 ## 5.Comparison to benchmark
 _How does your final solution compare to the benchmark you laid out at the outset? Did you improve on the benchmark? Why or why not?_
@@ -263,6 +267,39 @@ The model could be tuned for the hyper parameters. Following were the reasons fo
 ## 6.Visualizations
 Following are the train and validation set results achieved with YOLOV5:
 
+### F1 Curve 
+![F1 Curve](https://github.com/jojansky/cap-cv2/blob/0f5c686838e654e90a13ca63079b9bba82d64ef5/yolo_car_class_det5/F1_curve.png)
+
+### PR Curve
+![PR Curve](https://github.com/jojansky/cap-cv2/blob/0f5c686838e654e90a13ca63079b9bba82d64ef5/yolo_car_class_det5/PR_curve.png)
+
+### P Curve
+![P Curve](https://github.com/jojansky/cap-cv2/blob/0f5c686838e654e90a13ca63079b9bba82d64ef5/yolo_car_class_det5/P_curve.png)
+
+### R Curve
+![R Curve](https://github.com/jojansky/cap-cv2/blob/0f5c686838e654e90a13ca63079b9bba82d64ef5/yolo_car_class_det5/R_curve.png)
+
+### Confusion Matrix
+![R Curve](https://github.com/jojansky/cap-cv2/blob/0f5c686838e654e90a13ca63079b9bba82d64ef5/yolo_car_class_det5/confusion_matrix.png)
+
+### Example predictions 
+#### Batch 1
+##### Labels
+![Labels](https://github.com/jojansky/cap-cv2/blob/0f5c686838e654e90a13ca63079b9bba82d64ef5/yolo_car_class_det5/val_batch0_labels.jpg)
+##### Predictions
+![Predictions](https://github.com/jojansky/cap-cv2/blob/0f5c686838e654e90a13ca63079b9bba82d64ef5/yolo_car_class_det5/val_batch0_pred.jpg)
+
+#### Batch 2
+##### Labels
+![Labels](https://github.com/jojansky/cap-cv2/blob/0f5c686838e654e90a13ca63079b9bba82d64ef5/yolo_car_class_det5/val_batch1_labels.jpg)
+##### Predictions
+![Predictions](https://github.com/jojansky/cap-cv2/blob/0f5c686838e654e90a13ca63079b9bba82d64ef5/yolo_car_class_det5/val_batch1_pred.jpg)
+
+#### Batch 3
+##### Labels
+![Labels](https://github.com/jojansky/cap-cv2/blob/0f5c686838e654e90a13ca63079b9bba82d64ef5/yolo_car_class_det5/val_batch2_labels.jpg)
+##### Predictions
+![Predictions](https://github.com/jojansky/cap-cv2/blob/0f5c686838e654e90a13ca63079b9bba82d64ef5/yolo_car_class_det5/val_batch2_pred.jpg)
 
 
 ## 7.Implications
