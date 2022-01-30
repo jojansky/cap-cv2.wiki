@@ -220,14 +220,13 @@ We have decided on the final model after evaluating the following:
 3. mAP
 Following table illustrates the loss from multiple different algorithms:
 
-
 |            | SSD  | Faster RCNN | YOLOV5 |
 |------------|------|-------------|--------|
 | Total Loss | 0.32 | .9          | .03    |
 | mAP@.5     | -    | 0           | 0.871  |
 | mAP@.5:.95 | -    | 0           | 0.798  |
 
-### Learning Rate SSD Mobile Net
+### SSD Mobile Net
 Step 25100 per-step time 0.647s
 INFO:tensorflow:{'Loss/classification_loss': 0.21411954,
  'Loss/localization_loss': 0.020920731,
@@ -235,7 +234,16 @@ INFO:tensorflow:{'Loss/classification_loss': 0.21411954,
  'Loss/total_loss': 0.3277493,
  'learning_rate': 0.041025713}
 
-### Learning Rate Faster RCNN
+#### SSD Loss Graph
+![SSD Loss Graph](https://github.com/jojansky/cap-cv2/blob/39b063194980091ee7bdffa8184e3bf1797b0e43/images/images%20and%20graphs%20-%20Yolo%20SSD%20and%20RCNN/SSD_Loss_graph.png)
+#### SSD Object mAP
+![SSD Loss Graph](https://github.com/jojansky/cap-cv2/blob/39b063194980091ee7bdffa8184e3bf1797b0e43/images/images%20and%20graphs%20-%20Yolo%20SSD%20and%20RCNN/SSD_Object_mAP.png)
+#### SSD Object mAP Recall
+![SSD Loss Graph](https://github.com/jojansky/cap-cv2/blob/39b063194980091ee7bdffa8184e3bf1797b0e43/images/images%20and%20graphs%20-%20Yolo%20SSD%20and%20RCNN/SSD_Object_mAP_Recall.png)
+
+
+
+### Faster RCNN
 INFO:tensorflow:Step 81300 per-step time 0.385s
 I0123 16:02:19.061013 140287364614016 model_lib_v2.py:707] Step 81300 per-step time 0.385s
 INFO:tensorflow:{'Loss/BoxClassifierLoss/classification_loss': 0.00025892313,
@@ -245,6 +253,13 @@ INFO:tensorflow:{'Loss/BoxClassifierLoss/classification_loss': 0.00025892313,
  'Loss/regularization_loss': 0.0,
  'Loss/total_loss': 0.97247434,
  'learning_rate': 0.014088149}
+
+#### RCNN Loss Graph
+![RCNN Loss Graph](https://github.com/jojansky/cap-cv2/blob/39b063194980091ee7bdffa8184e3bf1797b0e43/images/images%20and%20graphs%20-%20Yolo%20SSD%20and%20RCNN/RCNN_Loss_graph.png)
+
+#### RCNN Object mAP
+![RCNN Object mAP](https://github.com/jojansky/cap-cv2/blob/39b063194980091ee7bdffa8184e3bf1797b0e43/images/images%20and%20graphs%20-%20Yolo%20SSD%20and%20RCNN/RCNN_Object_mAP.png)
+
 
 ### Learning Rate and mAP YOLOV5
 Epoch   gpu_mem       box       obj       cls    labels  img_size
