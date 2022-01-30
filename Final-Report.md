@@ -261,14 +261,18 @@ INFO:tensorflow:{'Loss/BoxClassifierLoss/classification_loss': 0.00025892313,
 ![RCNN Object mAP](https://github.com/jojansky/cap-cv2/blob/39b063194980091ee7bdffa8184e3bf1797b0e43/images/images%20and%20graphs%20-%20Yolo%20SSD%20and%20RCNN/RCNN_Object_mAP.png)
 
 
-### Learning Rate and mAP YOLOV5
+### YOLOV5
 Epoch   gpu_mem       box       obj       cls    labels  img_size
    145/199     1.73G   0.01598  0.007501   0.03879        54       224: 100% 204/204 [02:33<00:00,  1.33it/s]
                Class     Images     Labels          P          R     mAP@.5 mAP@.5:.95: 100% 26/26 [00:15<00:00,  1.68it/s]
                  all       1629       1629      0.808      0.813      0.871      0.798
 
-Based on the above model we can see that YOLOV5 has the best accuracy. 
+#### mAP YOLOV5
+![mAP YOLO V5](https://github.com/jojansky/cap-cv2/blob/39b063194980091ee7bdffa8184e3bf1797b0e43/images/images%20and%20graphs%20-%20Yolo%20SSD%20and%20RCNN/mAP%20YoloV5.png)
 
+![mAP YOLO V5](https://github.com/jojansky/cap-cv2/blob/39b063194980091ee7bdffa8184e3bf1797b0e43/images/images%20and%20graphs%20-%20Yolo%20SSD%20and%20RCNN/yolov5%20classification%20loss%20metrics%20on%20test%20images.png)
+
+![mAP YOLO V5](https://github.com/jojansky/cap-cv2/blob/39b063194980091ee7bdffa8184e3bf1797b0e43/images/images%20and%20graphs%20-%20Yolo%20SSD%20and%20RCNN/yolov5%20classification%20loss%20metrics%20on%20train%20images.png)
 
 
 ## 5.Comparison to benchmark
