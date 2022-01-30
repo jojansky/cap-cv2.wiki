@@ -33,7 +33,7 @@ _Briefly describe your problem methodology. Include information about the salien
 The problem is an object detection problem. A model is trained to detect within the 196 classes it is trained on. When an image is provided with the car object, the model would detect the object and classify it within the 196 classes it is trained on. It would also draw a bounding box around the object. 
 
 ### Methodology
-The methodology as defined we had identified in the interim report is to go through the following steps: 
+The methodology we followed is to go through the following steps:
 1. Exploratory Data Analysis 
 1. Pre-processing the data 
 1. Identifying algorithms that can be tested based on the data available and the solution space - object detection. 
@@ -41,7 +41,7 @@ The methodology as defined we had identified in the interim report is to go thro
 1. Integrating the model with a GUI
 
 ### Exploratory Data Analysis
-To start with the data is analyzed. The data is analyzed statistically to ascertain the following:
+The data is analyzed statistically to ascertain the following:
 * Identify the number of classes present. 
 * The amount of data present for each of the class provided. 
 * Anomaly in the data. 
@@ -60,22 +60,24 @@ Since this is an image data, the techniques applicable for image processing were
 1. Images were moved into the folder structure required for YOLO. 
 1. YOLO algorithm required that labels were generated as a text file. 
 1. YOLO also required the bounding box co-ordinate to be normalized starting x,y offset, and normalized height and width offset.
-1. Driving training images into train and validation split. We used 20% of training data for validation. 
+1. Dividing training images into train and validation split. We used 20% of training data for validation. 
 
 ### Algorithms used
 Since this is a object detection problem following algorithms were used: 
 #### 1) CNN (Control Algorithm) - 
-CNN is used a custom CNN object detection model. This is a vanilla model. This as a baseline model for further experiments. In this model, we have added two output sub networks from VGG output - one classification network for predicting the class and one regression network for predicting bounding box.
+CNN is used a custom CNN object detection model. This is a vanilla model. In this model, we have added two output sub networks from VGG output - one classification network for predicting the class and one regression network for predicting bounding box. This model did not provide a good accuracy for image classification hence we have not pursued it further.
+![CNN Architecture](https://github.com/jojansky/cap-cv2/blob/39b063194980091ee7bdffa8184e3bf1797b0e43/images/custom_cnn.png)
 
 #### 2) SSD - 
 SSD (Single Shot MultiBox Detector) is a popular algorithm in object detection. It’s generally faster than Faster RCNN. The SSD architecture is a single convolution network that learns to predict bounding box locations and classify these locations in one pass. Hence, SSD can be trained end-to-end. The SSD network consists of base architecture (MobileNet in this case) followed by several convolution layers:
-![](images/SSD_Mobilenet.png)
+![SSD Architecture](https://github.com/jojansky/cap-cv2/blob/39b063194980091ee7bdffa8184e3bf1797b0e43/images/SSD_Mobilenet.png)
 
 #### 3) Faster RCNN (Two step approach) - 
 Following are the major reasons for choosing Faster R-CNN over RCNN:
 1. R-CNN would need to classify 2000 region proposals.
 1. R-CNN takes around a minute for each test image, hence cannot be used for real time.
 1. Learning even at the RoI pooling layer.
+![Faster RCNN](http://incredible.ai/assets/images/faster-rcnn-architecture.png)
 
 #### 4) YOLO V5 (One shot Detection) - 
 
