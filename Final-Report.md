@@ -231,7 +231,19 @@ Following are the train and validation set results achieved with YOLOV5:
 ## 7.Implications
 _How   does   your   solution   affect   the   problem   in   the   domain   or   business?   What recommendations would you make, and with what level of confidence?_
 
+Following two use case to explain the implication of the model on the business domain. 
 
+### Used Car Portal
+By using the model to detect the make, year and the model of the car, whenever an user uploads the photo suggestions can be provided. This will make the process of putting a car for sale much easier. By making this easier for the user(seller), the user would recommend this to others. Also, there would be many cars to choose from for a potential car buyer. Even if the seller is not sure about the metadata, we can complete the metadata for him. 
+
+Car buyers can be shown related cars with similar make and model. This will increase the options to choose from for the buyer. This will incentivize the buyer to spend more time and look at the cars. 
+
+### Car Garage
+By using the model, the car garage software system can automatically detect the make, model and the year of the car. This will help the car garage application to automatically fetch all the metadata for the detected make and model of the car. For example, when a car comes to the garage, the make, model and other meta data of the car is fed manually into the software. The details like wheel balancing, wheel aligner, are specific for each make and the model and year of the car.
+
+However, with this model, that can be automated. This will lead to quicker servicing of the cars. This will also reduce the manual errors. With the manual process, the technician competency plays a huge role. However, by automating this through the model, the dependency of the technician's competency is removed.
+
+The current solution will give 90 +/-5 level of confidence.
 
 ## 8.Limitations
 _What are the limitations of your solution? Where does your model fall short in the real world? What can you do to enhance the solution?_
