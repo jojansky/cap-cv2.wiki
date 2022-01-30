@@ -235,8 +235,8 @@ _How   does   your   solution   affect   the   problem   in   the   domain   or 
 
 ## 8.Limitations
 _What are the limitations of your solution? Where does your model fall short in the real world? What can you do to enhance the solution?_
-
-
+1. The accuracy of the model is around 92% . This would be fine for many use cases identified earlier. However, if the use case demands higher accuracy, then further tuning of the model is required or we can use multi-stage detection algorithm like faster RCNN.
+1. One class per image would be detected. Since the input contained only one classification for each image, the training was done on single classification per each image.
 
 ## 9.Closing Reflections
 
