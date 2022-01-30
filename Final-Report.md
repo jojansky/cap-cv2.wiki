@@ -5,7 +5,7 @@ _Every  good  abstract  describes  briefly  what  was  intended  at  the  outset
 
 The objective of this project is to build a car classification and detection model with GUI. When an image is input through the GUI, the model would draw a bounding box and provide information about the make and the model of the car. The dataset used to train the model is Stanford Car Dataset. It contains multiple attributes about the car that can be used to detect the class of the car in the image.
 
-This application be used to identify cars from images that has application across different fields like -
+This application can be used to identify cars from images that has application across different fields like -
 
 1. Crime investigation - When they have to identify a car from a video feed, they could use this model. That way they can get the make and model of the car quickly.
 2. Used car portals - Use case - When users upload the picture of their car to sell, the UI Model could complete the other fields automatically for them. Also, this can be used to provide recommendations for similar cars for the users.
@@ -30,7 +30,7 @@ The data used is the Stanford Car Data. The Cars dataset contains 16,185 images 
 ## 2.Overview of the final process. 
 _Briefly describe your problem methodology. Include information about the salient features of your  data,  data  pre-processing  steps,  the  algorithms  you  used  and  how  you  combined techniques._
 
-The problem is a object detection problem. Where provided an image with the object the model would detect the object and classify it within the 192 classes it is trained on. It would draw a bounding box around the object. 
+The problem is an object detection problem. A model is trained to detect within the 196 classes it is trained on. When an image is provided with the car object, the model would detect the object and classify it within the 196 classes it is trained on. It would also draw a bounding box around the object. 
 
 ### Methodology
 The methodology as defined we had identified in the interim report is to go through the following steps: 
