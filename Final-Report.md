@@ -214,6 +214,9 @@ _Describe the final model in detail. What was the objective, what parameters wer
 The following parameters were used for model evaluation:
 1. mAP .95 etc. 
 
+We have decided on the final model after evaluating the following:
+1. mAP .
+
 
 ## 5.Comparison to benchmark
 _How does your final solution compare to the benchmark you laid out at the outset? Did you improve on the benchmark? Why or why not?_
