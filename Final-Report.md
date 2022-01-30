@@ -211,20 +211,23 @@ Flask based front end was chosen for the GUI. The GUI was purposefully kept simp
 
 ## 4.Model evaluation
 _Describe the final model in detail. What was the objective, what parameters were prominent, and how did you evaluate the success of your models?_
-The following parameters were used for model evaluation:
-1. mAP .95 etc. 
+
 
 We have decided on the final model after evaluating the following:
-1. The learning rate
-2. Loss
-3. mAP
+
+1. Loss
+2. mAP@.5 
+3. mAP@.5:.95
+
 Following table illustrates the loss from multiple different algorithms:
 
 |            | SSD  | Faster RCNN | YOLOV5 |
 |------------|------|-------------|--------|
 | Total Loss | 0.32 | .9          | .03    |
-| mAP@.5     | -    | 0           | 0.871  |
-| mAP@.5:.95 | -    | 0           | 0.798  |
+| mAP@.5     | 0.65 | NA          | 0.871  |
+| mAP@.5:.95 | 0.65 | NA          | 0.798  |
+
+Based on the preliminary analysis YOLOV5 is better. Hence, it is taken up for further training and tuning. 
 
 ### SSD Mobile Net
 Step 25100 per-step time 0.647s
